@@ -8,6 +8,13 @@ $$
 $$
 Both relative entropies are uniformly bounded. The rescaled curves are tight in the uniform metric modulo reparametrization and every subsequential limit of $P_m^n$ is mutually absolutely continuous with chordal $\mathrm{SLE}_3$ from $a$ to $b$. This does not identify a unique thermal limit.
 
+## Additional conclusions
+
+* **Marked corners and larger boundaries.** The same estimates hold at marks in fixed polygonal sectors of any angle strictly between zero and $2\pi$, under the [local ray and approximation hypotheses](corners.md). Both marks may be corners. The linear contour count below can be weakened to (19) with a small absolute positive exponent.
+* **One family in the mass parameter.** [The likelihood theorem](family.md) gives uniformly Lipschitz dependence in total variation and a quadratic bound on both relative entropies for every pair of parameters in a fixed bounded window. One can extract a single subsequence for all real masses. Its limiting laws have simultaneous positive densities relative to chordal $\mathrm{SLE}_3$. Their log Lipschitz constant on each compact interval has exponential moments of every order. The laws have both one-sided derivatives in total variation at every mass and a two-sided derivative outside a countable set.
+
+[Qian, issue 9872](https://github.com/OpenRSI-Foundation/physics-commons/issues/9872) also addresses the original smooth-mark question. We include the earlier argument to specify the estimates used in both extensions.
+
 ## Discretization
 
 Here are precise sufficient conditions, in lattice units before rescaling.
@@ -28,4 +35,4 @@ For example, digitize by lattice centers in $nD$, keeping the component of a fix
 
 For a manual reproduction see the [research and audit notes](log.md). The argument is mathematical and relies on the cited results, including the near-critical four-arm estimate and local specific-heat stability in Feng's preprint. No external refereeing or formal verification is claimed.
 
-Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) performed the research, derivation, writing and checks. Original material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the research, derivation, writing and checks. Original material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
